@@ -7,6 +7,7 @@ public class Test2 implements Test{
 
     }
 
+
     @Override
     public void meth2() {
         System.out.println("METH2");

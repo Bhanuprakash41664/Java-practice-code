@@ -19,8 +19,6 @@ public class FinalMy {
     {
         this.MAX = MAX;
     }
-
-
     public static void main(String[] args) {
         FinalMy finalMy = new FinalMy(20);
     }
